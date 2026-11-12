@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202124; }
+    .title { font-size: 30px; font-weight: bold; }
+    .name { font-size: 21px; font-weight: bold; }
+    .body { font-size: 17px; }
+    .box { fill: white; stroke: #202124; stroke-width: 2; }
+    .line { stroke: #202124; stroke-width: 2; fill: none; }
+  </style>
+  <rect width="1100" height="780" fill="#fafafa"/>
+  <text x="550" y="42" text-anchor="middle" class="title">C1 - Klassendiagramm Fahrzeuge</text>
+
+  <rect x="350" y="75" width="400" height="378" class="box"/>
+  <text x="550" y="108" text-anchor="middle" class="name">Fahrzeug</text>
+  <line x1="350" y1="125" x2="750" y2="125" class="line"/>
+  <text x="370" y="154" class="body">- marke: str</text>
+  <text x="370" y="180" class="body">- baujahr: int</text>
+  <text x="370" y="206" class="body">- km_stand: int</text>
+  <text x="370" y="232" class="body">- farbe: str</text>
+  <line x1="350" y1="248" x2="750" y2="248" class="line"/>
+  <text x="370" y="276" class="body">+ get_marke(): str</text>
+  <text x="370" y="302" class="body">+ set_marke(marke: str): None</text>
+  <text x="370" y="328" class="body">+ get_baujahr(): int</text>
+  <text x="370" y="354" class="body">+ set_baujahr(baujahr: int): None</text>
+  <text x="370" y="380" class="body">+ get_km_stand(): int</text>
+  <text x="370" y="406" class="body">+ set_km_stand(km_stand: int): None</text>
+  <text x="370" y="432" class="body">+ get_farbe() / set_farbe(farbe: str)</text>
+
+  <path d="M 550 575 L 550 515 L 550 480 L 550 480 L 550 453" class="line"/>
+  <path d="M 550 453 L 540 469 L 560 469 Z" fill="white" stroke="#202124" stroke-width="2"/>
+  <path d="M 300 575 L 300 515 L 550 515" class="line"/>
+  <path d="M 800 575 L 800 515 L 550 515" class="line"/>
+
+  <rect x="100" y="575" width="400" height="160" class="box"/>
+  <text x="300" y="609" text-anchor="middle" class="name">Pkw</text>
+  <line x1="100" y1="625" x2="500" y2="625" class="line"/>
+  <text x="120" y="655" class="body">- kofferaumvolumen: int</text>
+  <line x1="100" y1="670" x2="500" y2="670" class="line"/>
+  <text x="120" y="701" class="body">+ get/set_kofferaumvolumen(...)</text>
+
+  <rect x="600" y="575" width="400" height="160" class="box"/>
+  <text x="800" y="609" text-anchor="middle" class="name">Lkw</text>
+  <line x1="600" y1="625" x2="1000" y2="625" class="line"/>
+  <text x="620" y="655" class="body">- gewichtsklasse: float</text>
+  <line x1="600" y1="670" x2="1000" y2="670" class="line"/>
+  <text x="620" y="701" class="body">+ get/set_gewichtsklasse(...)</text>
+</svg>

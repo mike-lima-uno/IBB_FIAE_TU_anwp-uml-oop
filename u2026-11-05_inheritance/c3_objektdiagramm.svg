@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="420" viewBox="0 0 850 420">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202124; }
+    .title { font-size: 28px; font-weight: bold; }
+    .name { font-size: 22px; font-weight: bold; }
+    .body { font-size: 19px; }
+    .box { fill: white; stroke: #202124; stroke-width: 2; }
+    .line { stroke: #202124; stroke-width: 2; }
+  </style>
+  <rect width="850" height="420" fill="#fafafa"/>
+  <text x="425" y="48" text-anchor="middle" class="title">C3 - Objektdiagramm</text>
+  <rect x="165" y="90" width="520" height="280" class="box"/>
+  <text x="425" y="132" text-anchor="middle" class="name">remote : RemoteControl</text>
+  <line x1="165" y1="151" x2="685" y2="151" class="line"/>
+  <text x="200" y="193" class="body">volume = 25</text>
+  <text x="200" y="231" class="body">current_channel = 4</text>
+  <text x="200" y="269" class="body">program_list = ["News", "Dokumentation"]</text>
+  <text x="200" y="307" class="body">is_on = False</text>
+  <text x="200" y="344" class="body">Zustand am Ende von c3_main.py</text>
+</svg>

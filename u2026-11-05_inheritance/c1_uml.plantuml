@@ -1,0 +1,53 @@
+@startuml C1_Klassendiagramm
+title C1 - Klassendiagramm Fahrzeuge
+
+class Fahrzeug {
+  - marke: str
+  - baujahr: int
+  - km_stand: int
+  - farbe: str
+  + get_marke(): str
+  + set_marke(marke: str): None
+  + get_baujahr(): int
+  + set_baujahr(baujahr: int): None
+  + get_km_stand(): int
+  + set_km_stand(km_stand: int): None
+  + get_farbe(): str
+  + set_farbe(farbe: str): None
+}
+
+class Pkw {
+  - kofferaumvolumen: int
+  + get_kofferaumvolumen(): int
+  + set_kofferaumvolumen(kofferaumvolumen: int): None
+}
+
+class Lkw {
+  - gewichtsklasse: float
+  + get_gewichtsklasse(): float
+  + set_gewichtsklasse(gewichtsklasse: float): None
+}
+
+Fahrzeug <|-- Pkw
+Fahrzeug <|-- Lkw
+@enduml
+
+@startuml C1_Objektdiagramm
+title C1 - Objektdiagramm (Zustand nach c1_main.py)
+
+object "pkw : Pkw" as pkw {
+  marke = "Volkswagen"
+  baujahr = 2022
+  km_stand = 19000
+  farbe = "Blau"
+  kofferaumvolumen = 380
+}
+
+object "lkw : Lkw" as lkw {
+  marke = "Mercedes-Benz"
+  baujahr = 2020
+  km_stand = 92000
+  farbe = "Weiss"
+  gewichtsklasse = 7.5
+}
+@enduml

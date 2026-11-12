@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202124; }
+    .title { font-size: 29px; font-weight: bold; }
+    .name { font-size: 21px; font-weight: bold; }
+    .body { font-size: 18px; }
+    .box { fill: white; stroke: #202124; stroke-width: 2; }
+    .line { stroke: #202124; stroke-width: 2; fill: none; }
+  </style>
+  <rect width="1000" height="700" fill="#fafafa"/>
+  <text x="500" y="44" text-anchor="middle" class="title">C2 - Klassendiagramm IT-Komponenten</text>
+
+  <rect x="300" y="90" width="400" height="170" class="box"/>
+  <text x="500" y="127" text-anchor="middle" class="name">ITGeraet</text>
+  <line x1="300" y1="145" x2="700" y2="145" class="line"/>
+  <text x="325" y="178" class="body">+ hostname: str</text>
+  <text x="325" y="208" class="body">+ ip_adresse: str</text>
+  <line x1="300" y1="222" x2="700" y2="222" class="line"/>
+  <text x="325" y="249" class="body">+ get_info(): str</text>
+
+  <path d="M 500 425 L 500 345 L 500 290 L 500 260" class="line"/>
+  <path d="M 500 260 L 490 277 L 510 277 Z" fill="white" stroke="#202124" stroke-width="2"/>
+  <path d="M 270 425 L 270 345 L 500 345" class="line"/>
+  <path d="M 730 425 L 730 345 L 500 345" class="line"/>
+
+  <rect x="70" y="425" width="400" height="210" class="box"/>
+  <text x="270" y="462" text-anchor="middle" class="name">Server</text>
+  <line x1="70" y1="480" x2="470" y2="480" class="line"/>
+  <text x="95" y="513" class="body">+ cpu_kerne: int</text>
+  <text x="95" y="543" class="body">+ ram_gb: int</text>
+  <text x="95" y="573" class="body">+ is_virtual: bool</text>
+  <line x1="70" y1="587" x2="470" y2="587" class="line"/>
+  <text x="95" y="617" class="body">+ get_info(): str</text>
+
+  <rect x="530" y="425" width="400" height="210" class="box"/>
+  <text x="730" y="462" text-anchor="middle" class="name">Switch</text>
+  <line x1="530" y1="480" x2="930" y2="480" class="line"/>
+  <text x="555" y="513" class="body">+ anzahl_ports: int</text>
+  <text x="555" y="543" class="body">+ managed: bool</text>
+  <line x1="530" y1="587" x2="930" y2="587" class="line"/>
+  <text x="555" y="617" class="body">+ get_info(): str</text>
+</svg>

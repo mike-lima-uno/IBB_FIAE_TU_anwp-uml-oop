@@ -1,0 +1,44 @@
+@startuml C2_Klassendiagramm
+title C2 - Klassendiagramm IT-Komponenten
+
+class ITGeraet {
+  + hostname: str
+  + ip_adresse: str
+  + get_info(): str
+}
+
+class Server {
+  + cpu_kerne: int
+  + ram_gb: int
+  + is_virtual: bool
+  + get_info(): str
+}
+
+class Switch {
+  + anzahl_ports: int
+  + managed: bool
+  + get_info(): str
+}
+
+ITGeraet <|-- Server
+ITGeraet <|-- Switch
+@enduml
+
+@startuml C2_Objektdiagramm
+title C2 - Objektdiagramm (Objekte aus c2_main.py)
+
+object "server : Server" as server {
+  hostname = "srv01"
+  ip_adresse = "192.168.1.10"
+  cpu_kerne = 8
+  ram_gb = 32
+  is_virtual = True
+}
+
+object "switch : Switch" as switch {
+  hostname = "sw01"
+  ip_adresse = "192.168.1.2"
+  anzahl_ports = 24
+  managed = True
+}
+@enduml

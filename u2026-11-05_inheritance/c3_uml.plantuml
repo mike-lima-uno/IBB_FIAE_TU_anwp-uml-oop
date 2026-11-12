@@ -1,0 +1,31 @@
+@startuml C3_Klassendiagramm
+title C3 - Klassendiagramm RemoteControl
+
+class RemoteControl {
+  - volume: int
+  - current_channel: int
+  - program_list: List[str]
+  - is_on: bool
+  + turn_on(): None
+  + turn_off(): None
+  + volume_up(): None
+  + volume_down(): None
+  + set_volume(level: int): None
+  + next_channel(): None
+  + previous_channel(): None
+  + set_channel(channel_number: int): None
+  + add_program(program_name: str): None
+  + get_status(): dict
+}
+@enduml
+
+@startuml C3_Objektdiagramm
+title C3 - Objektdiagramm (Zustand nach c3_main.py)
+
+object "remote : RemoteControl" as remote {
+  volume = 25
+  current_channel = 4
+  program_list = ["News", "Dokumentation"]
+  is_on = False
+}
+@enduml

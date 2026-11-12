@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202124; }
+    .title { font-size: 28px; font-weight: bold; }
+    .name { font-size: 21px; font-weight: bold; }
+    .body { font-size: 18px; }
+    .box { fill: white; stroke: #202124; stroke-width: 2; }
+    .line { stroke: #202124; stroke-width: 2; }
+  </style>
+  <rect width="1000" height="440" fill="#fafafa"/>
+  <text x="500" y="44" text-anchor="middle" class="title">C2 - Objektdiagramm</text>
+  <rect x="70" y="90" width="400" height="285" class="box"/>
+  <text x="270" y="127" text-anchor="middle" class="name">server : Server</text>
+  <line x1="70" y1="145" x2="470" y2="145" class="line"/>
+  <text x="95" y="181" class="body">hostname = "srv01"</text>
+  <text x="95" y="217" class="body">ip_adresse = "192.168.1.10"</text>
+  <text x="95" y="253" class="body">cpu_kerne = 8</text>
+  <text x="95" y="289" class="body">ram_gb = 32</text>
+  <text x="95" y="325" class="body">is_virtual = True</text>
+
+  <rect x="530" y="90" width="400" height="285" class="box"/>
+  <text x="730" y="127" text-anchor="middle" class="name">switch : Switch</text>
+  <line x1="530" y1="145" x2="930" y2="145" class="line"/>
+  <text x="555" y="181" class="body">hostname = "sw01"</text>
+  <text x="555" y="217" class="body">ip_adresse = "192.168.1.2"</text>
+  <text x="555" y="253" class="body">anzahl_ports = 24</text>
+  <text x="555" y="289" class="body">managed = True</text>
+</svg>

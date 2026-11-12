@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="700" viewBox="0 0 950 700">
+  <style>
+    text { font-family: Arial, sans-serif; fill: #202124; }
+    .title { font-size: 30px; font-weight: bold; }
+    .name { font-size: 22px; font-weight: bold; }
+    .body { font-size: 18px; }
+    .box { fill: white; stroke: #202124; stroke-width: 2; }
+    .line { stroke: #202124; stroke-width: 2; }
+  </style>
+  <rect width="950" height="700" fill="#fafafa"/>
+  <text x="475" y="48" text-anchor="middle" class="title">C3 - Klassendiagramm RemoteControl</text>
+  <rect x="180" y="90" width="590" height="550" class="box"/>
+  <text x="475" y="130" text-anchor="middle" class="name">RemoteControl</text>
+  <line x1="180" y1="150" x2="770" y2="150" class="line"/>
+  <text x="210" y="187" class="body">- volume: int</text>
+  <text x="210" y="220" class="body">- current_channel: int</text>
+  <text x="210" y="253" class="body">- program_list: List[str]</text>
+  <text x="210" y="286" class="body">- is_on: bool</text>
+  <line x1="180" y1="307" x2="770" y2="307" class="line"/>
+  <text x="210" y="343" class="body">+ turn_on(): None</text>
+  <text x="210" y="376" class="body">+ turn_off(): None</text>
+  <text x="210" y="409" class="body">+ volume_up() / volume_down(): None</text>
+  <text x="210" y="442" class="body">+ set_volume(level: int): None</text>
+  <text x="210" y="475" class="body">+ next_channel() / previous_channel(): None</text>
+  <text x="210" y="508" class="body">+ set_channel(channel_number: int): None</text>
+  <text x="210" y="541" class="body">+ add_program(program_name: str): None</text>
+  <text x="210" y="574" class="body">+ get_status(): dict</text>
+</svg>
